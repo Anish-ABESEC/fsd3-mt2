@@ -8,10 +8,10 @@ function Footer() {
         </div>
         <div className="footer-student">
           <p>
-            <strong>Student Name:</strong> Ansh Atri
+            <strong>Student Name:</strong> Anish Kumar Singh
           </p>
           <p>
-            <strong>Roll Number:</strong> [ENTER YOUR ACTUAL ROLL NUMBER]
+            <strong>Roll Number:</strong> 2500320100200
           </p>
         </div>
       </div>
