@@ -290,22 +290,28 @@ You can deploy manually as two separate Render services (recommended for exam su
 1. Replace `[ENTER YOUR ACTUAL ROLL NUMBER]` in `frontend/src/components/Footer.jsx` with your actual roll number.
 2. Initialize Git in the root folder (`fsd3-mt2/`):
 
-```bash
-git init
-git add .
-git status
-```
+   ```bash
+   git init
+   git add .
+   git status
+   ```
 
-Confirm that `node_modules/` and `.env` files are **NOT** staged.
+   Confirm that `node_modules/` and `.env` files are **NOT** staged.
 
 3. Commit and push to your GitHub repository named `fsd3-mt2`:
 
-```bash
-git commit -m "Initial commit: Campus Lost and Found Portal"
-git branch -M main
-git remote add origin https://github.com/<your-username>/fsd3-mt2.git
-git push -u origin main
-```
+   ```bash
+   git commit -m "Initial commit: Campus Lost and Found Portal"
+   git branch -M main
+   git remote add origin [https://github.com/Anish-ABESEC/fsd3-mt2.git](https://github.com/Anish-ABESEC/fsd3-mt2.git)
+   git push -u origin main
+   ```
 
 4. Open the repository on GitHub and verify that `frontend/`, `backend/`, and `README.md` are visible with all source files.
 5. Submit the GitHub repository URL on the exam form.
+
+---
+
+## Author
+
+- **Anish-ABESEC**
