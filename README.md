@@ -6,6 +6,17 @@ Students can report lost or found items on campus, browse and filter submitted r
 
 ---
 
+## Live Deployment URLs
+
+| Service | URL |
+| --- | --- |
+| **Live Frontend (Render Static Site)** | https://fsd3-mt2-frontend-j8f3.onrender.com |
+| **Live Backend API (Render Web Service)** | https://fsd3-mt2-backend-57rn.onrender.com |
+| **Backend Health Check** | https://fsd3-mt2-backend-57rn.onrender.com/api/health |
+| **GitHub Repository** | https://github.com/Anish-ABESEC/fsd3-mt2 |
+
+---
+
 ## Features
 
 ### 1. Live Dashboard
